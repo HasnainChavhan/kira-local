@@ -1,4 +1,8 @@
-# 📄 AI-Enabled Document Question Answering System
+# Kira Local — Offline Document Q&A
+
+**Portfolio scope:** Prototype source; local setup and privacy review required. The linked concept demo does not host this backend.
+
+[Project directory](https://hasnainchavhan.github.io/#projects) · [Deployment and verification map](https://github.com/HasnainChavhan/HasnainChavhan.github.io/blob/main/docs/DEPLOYMENT_STATUS.md)
 
 <p align="center"> 
   <img src="https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge" />
