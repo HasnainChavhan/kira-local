@@ -1,6 +1,8 @@
 # Kira Local — Offline Document Q&A
 
-**Portfolio scope:** Prototype source; local setup and privacy review required. The linked concept demo does not host this backend.
+A local document Q&A experiment using Streamlit and Ollama to explore retrieval and local language-model interaction.
+
+**Current status:** Prototype source; local setup and privacy review required. The linked concept demo does not host this backend.
 
 [Project directory](https://hasnainchavhan.github.io/#projects) · [Deployment and verification map](https://github.com/HasnainChavhan/HasnainChavhan.github.io/blob/main/docs/DEPLOYMENT_STATUS.md)
 
@@ -16,20 +18,20 @@
 
 ---
 
-##  Overview
+## Overview
 
 The **AI-Enabled Document Question Answering System** is a production-ready intelligent assistant designed to read documents, extract knowledge, and answer queries using **Local LLMs via Ollama**.
 
 This system performs:
 
--  PDF/TXT document ingestion  
+- PDF/TXT document ingestion  
 - Semantic chunking  
--  Embedding generation (via Ollama)  
--  Semantic retrieval using cosine similarity  
--  LLM-powered reasoning with citations  
--  Voice input  
--  Voice output  
--  Query logging + traceability  
+- Embedding generation (via Ollama)  
+- Semantic retrieval using cosine similarity  
+- LLM-powered reasoning with citations  
+- Voice input  
+- Voice output  
+- Query logging + traceability  
 
 It's perfect for **legal analysis, research, compliance, academic work, enterprise documentation, and knowledge extraction**.
 
@@ -37,13 +39,13 @@ It's perfect for **legal analysis, research, compliance, academic work, enterpri
 
 ## Features
 
-###  Local LLM-Powered Q&A  
+### Local LLM-Powered Q&A  
 Runs offline using Ollama models: Llama-3, Mistral, Phi-3, etc.
 
 ### Multi-Document Upload  
 Handles multiple PDFs / text files.
 
-###  RAG-Based Answering  
+### RAG-Based Answering  
 Retrieval-Augmented Generation ensures accurate, citation-based answers.
 
 ### Voice Input  
